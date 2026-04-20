@@ -7,22 +7,22 @@
   <meta name="description" content="未経験から副業・収益化への一歩を、丁寧に伴走するHaxParkメインメンター 辻 龍一の紹介サイト。" />
   <style>
     :root {
-      --bg: #f7f9fc;
-      --bg-soft: #eef3f8;
-      --surface: rgba(255, 255, 255, 0.84);
-      --surface-strong: #ffffff;
-      --text: #111827;
-      --muted: #5f6b7a;
-      --line: rgba(17, 24, 39, 0.08);
-      --line-strong: rgba(17, 24, 39, 0.14);
-      --brand: #0f172a;
-      --brand-soft: #1e293b;
-      --accent: #2b7fff;
-      --accent-soft: #8ec5ff;
-      --shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
-      --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
-      --radius-xl: 32px;
-      --radius-lg: 24px;
+      --bg: #ffffff;
+      --bg-soft: #f7f7f8;
+      --surface: #ffffff;
+      --surface-soft: #fbfbfb;
+      --text: #111111;
+      --muted: #5d5d63;
+      --line: rgba(17, 17, 17, 0.08);
+      --line-strong: rgba(17, 17, 17, 0.14);
+      --brand: #111111;
+      --red: #f31717;
+      --red-deep: #d90f0f;
+      --red-soft: rgba(243, 23, 23, 0.08);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.08);
+      --shadow-soft: 0 12px 28px rgba(0, 0, 0, 0.06);
+      --radius-xl: 36px;
+      --radius-lg: 26px;
       --radius-md: 18px;
       --max: 1180px;
     }
@@ -34,9 +34,8 @@
       font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at top right, rgba(142, 197, 255, 0.28), transparent 24%),
-        radial-gradient(circle at top left, rgba(255, 255, 255, 0.9), transparent 30%),
-        linear-gradient(180deg, #fbfcfe 0%, #f3f7fb 100%);
+        radial-gradient(circle at top right, rgba(243, 23, 23, 0.06), transparent 24%),
+        linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
       line-height: 1.75;
       letter-spacing: 0.01em;
     }
@@ -50,7 +49,7 @@
     }
 
     .section {
-      padding: 96px 0;
+      padding: 100px 0;
       position: relative;
     }
 
@@ -58,47 +57,47 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
       margin-bottom: 18px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red);
     }
 
     .eyebrow::before {
       content: "";
       width: 36px;
-      height: 1px;
-      background: linear-gradient(90deg, var(--accent), transparent);
+      height: 2px;
+      background: var(--red);
     }
 
     .section-title {
       margin: 0 0 18px;
-      font-size: clamp(30px, 4vw, 56px);
-      line-height: 1.15;
+      font-size: clamp(32px, 4vw, 60px);
+      line-height: 1.12;
       letter-spacing: 0.02em;
       color: var(--brand);
     }
 
     .section-lead {
       margin: 0;
-      font-size: 17px;
-      color: var(--muted);
       max-width: 760px;
+      color: var(--muted);
+      font-size: 17px;
     }
 
     .nav-wrap {
       position: sticky;
       top: 0;
-      z-index: 20;
-      backdrop-filter: blur(14px);
-      background: rgba(247, 249, 252, 0.74);
-      border-bottom: 1px solid rgba(17, 24, 39, 0.05);
+      z-index: 30;
+      background: rgba(255,255,255,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(17,17,17,0.05);
     }
 
     .nav {
-      min-height: 78px;
+      min-height: 84px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -109,53 +108,15 @@
       display: flex;
       align-items: center;
       gap: 14px;
-      font-weight: 800;
       color: var(--brand);
+      font-weight: 900;
       letter-spacing: 0.02em;
     }
 
-    .brand-mark {
-      width: 18px;
-      height: 18px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-soft));
-      box-shadow: 0 0 0 8px rgba(43, 127, 255, 0.08);
-      flex: 0 0 auto;
-    }
-
     .brand-logo {
-      height: 34px;
+      height: 30px;
       width: auto;
       display: block;
-      flex: 0 0 auto;
-    }
-
-    .hero-logo-wrap {
-      margin-bottom: 24px;
-    }
-
-    .hero-logo-box {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 72px;
-      padding: 16px 22px;
-      border-radius: 22px;
-      background: rgba(255,255,255,0.82);
-      border: 1px solid rgba(17,24,39,0.06);
-      box-shadow: var(--shadow-soft);
-    }
-
-    .hero-logo {
-      height: 42px;
-      width: auto;
-      display: block;
-    }
-
-    .hero-logo-note {
-      margin-top: 10px;
-      font-size: 13px;
-      color: var(--muted);
     }
 
     .nav-links {
@@ -166,51 +127,76 @@
       color: var(--muted);
     }
 
-    .nav-links a:hover { color: var(--brand); }
+    .nav-links a:hover { color: var(--red); }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 52px;
-      padding: 0 22px;
+      min-height: 54px;
+      padding: 0 24px;
       border-radius: 999px;
-      font-size: 15px;
-      font-weight: 700;
-      transition: 0.2s ease;
       border: 1px solid transparent;
+      font-size: 15px;
+      font-weight: 800;
+      transition: 0.2s ease;
       cursor: pointer;
     }
 
     .btn-primary {
-      color: #fff;
-      background: linear-gradient(135deg, var(--brand) 0%, #1f4fff 100%);
-      box-shadow: 0 14px 28px rgba(31, 79, 255, 0.2);
+      background: var(--red);
+      color: #ffffff;
+      box-shadow: 0 16px 30px rgba(243, 23, 23, 0.22);
     }
 
-    .btn-primary:hover { transform: translateY(-1px); }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: var(--red-deep);
+    }
 
     .btn-secondary {
+      background: #ffffff;
       color: var(--brand);
-      background: rgba(255,255,255,0.8);
-      border-color: var(--line);
+      border-color: var(--line-strong);
     }
 
     .hero {
-      padding: 72px 0 90px;
+      padding: 56px 0 92px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.06fr 0.94fr;
-      gap: 40px;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 42px;
       align-items: center;
+    }
+
+    .hero-logo-wrap {
+      margin-bottom: 28px;
+    }
+
+    .hero-logo-box {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 84px;
+      padding: 18px 24px;
+      border-radius: 24px;
+      background: #ffffff;
+      border: 1px solid rgba(17,17,17,0.06);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-logo {
+      height: 52px;
+      width: auto;
+      display: block;
     }
 
     .hero-copy h1 {
       margin: 0 0 22px;
-      font-size: clamp(42px, 6vw, 86px);
-      line-height: 1.03;
+      font-size: clamp(42px, 6vw, 90px);
+      line-height: 0.98;
       letter-spacing: 0.02em;
       color: var(--brand);
     }
@@ -218,29 +204,29 @@
     .hero-copy h1 .sub {
       display: block;
       margin-top: 18px;
-      font-size: clamp(18px, 2vw, 26px);
+      font-size: clamp(18px, 2.2vw, 28px);
       line-height: 1.5;
-      font-weight: 600;
-      color: var(--brand-soft);
+      font-weight: 700;
+      color: #242424;
     }
 
     .lead-card {
       margin: 0 0 28px;
-      padding: 18px 20px;
-      border-radius: 22px;
-      background: rgba(255,255,255,0.72);
-      border: 1px solid rgba(17, 24, 39, 0.06);
+      padding: 20px 22px;
+      border-radius: 24px;
+      background: var(--surface);
+      border: 1px solid rgba(17,17,17,0.06);
       box-shadow: var(--shadow-soft);
       color: var(--muted);
       font-size: 16px;
-      max-width: 720px;
+      max-width: 740px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 30px;
     }
 
     .hero-metrics {
@@ -252,26 +238,27 @@
     .metric {
       padding: 22px;
       border-radius: 24px;
-      background: rgba(255,255,255,0.78);
-      border: 1px solid rgba(17, 24, 39, 0.06);
+      background: #ffffff;
+      border: 1px solid rgba(17,17,17,0.06);
       box-shadow: var(--shadow-soft);
     }
 
     .metric .label {
       display: block;
-      color: var(--muted);
-      font-size: 12px;
       margin-bottom: 8px;
-      letter-spacing: 0.08em;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      color: var(--red);
     }
 
     .metric strong {
       display: block;
+      margin-bottom: 6px;
       font-size: clamp(24px, 3vw, 34px);
       line-height: 1.2;
       color: var(--brand);
-      margin-bottom: 6px;
     }
 
     .metric p {
@@ -282,10 +269,10 @@
 
     .hero-visual {
       position: relative;
-      background: linear-gradient(180deg, rgba(255,255,255,0.84), rgba(247,249,252,0.88));
-      border: 1px solid rgba(17, 24, 39, 0.06);
-      border-radius: 36px;
       padding: 24px;
+      border-radius: 40px;
+      background: #ffffff;
+      border: 1px solid rgba(17,17,17,0.06);
       box-shadow: var(--shadow);
       overflow: hidden;
     }
@@ -293,58 +280,59 @@
     .hero-visual::before {
       content: "";
       position: absolute;
-      inset: auto -80px -80px auto;
-      width: 240px;
-      height: 240px;
+      inset: -60px -60px auto auto;
+      width: 220px;
+      height: 220px;
       border-radius: 999px;
-      background: radial-gradient(circle, rgba(43,127,255,0.22), transparent 68%);
+      background: radial-gradient(circle, rgba(243,23,23,0.14), transparent 70%);
       pointer-events: none;
     }
 
     .photo-frame {
-      aspect-ratio: 0.94 / 1.06;
-      border-radius: 28px;
-      background:
-        linear-gradient(135deg, rgba(43,127,255,0.12), rgba(255,255,255,0.5)),
-        linear-gradient(180deg, #f7fbff, #edf3fa);
-      border: 1px dashed rgba(17, 24, 39, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 28px;
-      color: var(--muted);
+      aspect-ratio: 1 / 1;
+      border-radius: 30px;
+      overflow: hidden;
+      background: #f2f2f2;
+      border: 1px solid rgba(17,17,17,0.08);
     }
 
-    .photo-frame strong {
-      display: block;
-      color: var(--brand);
-      margin-bottom: 10px;
-      font-size: 18px;
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
     }
 
     .floating-note {
       position: absolute;
-      right: 20px;
-      bottom: 20px;
+      right: 18px;
+      bottom: 18px;
       max-width: 280px;
       padding: 16px 18px;
       border-radius: 20px;
-      background: rgba(255,255,255,0.92);
-      border: 1px solid rgba(17,24,39,0.08);
+      background: rgba(255,255,255,0.96);
+      border: 1px solid rgba(17,17,17,0.08);
       box-shadow: var(--shadow-soft);
+      color: var(--brand);
       font-size: 14px;
-      color: var(--brand-soft);
+      font-weight: 700;
     }
 
     .quote-band {
       margin-top: 18px;
       padding: 18px 22px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, rgba(43,127,255,0.08), rgba(255,255,255,0.72));
-      border: 1px solid rgba(17,24,39,0.06);
-      font-weight: 700;
+      border-radius: 24px;
+      background: var(--red-soft);
+      border: 1px solid rgba(243,23,23,0.12);
       color: var(--brand);
+      font-weight: 800;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: start;
     }
 
     .cards-3,
@@ -356,63 +344,48 @@
     .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
-    .card {
-      padding: 28px;
-      border-radius: var(--radius-xl);
-      background: rgba(255,255,255,0.8);
-      border: 1px solid rgba(17,24,39,0.06);
+    .card,
+    .panel {
+      background: #ffffff;
+      border: 1px solid rgba(17,17,17,0.06);
       box-shadow: var(--shadow);
+      border-radius: var(--radius-xl);
     }
 
-    .card h3 {
-      margin: 0 0 12px;
-      font-size: 24px;
-      line-height: 1.35;
+    .card { padding: 30px; }
+    .panel { padding: 36px; }
+
+    .card h3,
+    .panel h3 {
+      margin: 0 0 14px;
       color: var(--brand);
+      line-height: 1.3;
     }
+
+    .card h3 { font-size: 24px; }
+    .panel h3 { font-size: 30px; }
 
     .card p,
-    .card li {
+    .card li,
+    .panel p {
+      margin: 0;
       color: var(--muted);
       font-size: 15px;
     }
 
     .icon-box {
-      width: 56px;
-      height: 56px;
+      width: 58px;
+      height: 58px;
       border-radius: 18px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(135deg, rgba(15,23,42,0.96), rgba(43,127,255,0.92));
-      color: #fff;
-      font-size: 24px;
       margin-bottom: 18px;
+      background: var(--red);
+      color: #ffffff;
+      font-size: 24px;
+      box-shadow: 0 14px 24px rgba(243, 23, 23, 0.18);
     }
-
-    .split {
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 28px;
-      align-items: start;
-    }
-
-    .panel {
-      padding: 34px;
-      border-radius: 34px;
-      background: rgba(255,255,255,0.8);
-      border: 1px solid rgba(17,24,39,0.06);
-      box-shadow: var(--shadow);
-    }
-
-    .panel h3 {
-      margin: 0 0 16px;
-      font-size: 28px;
-      line-height: 1.3;
-      color: var(--brand);
-    }
-
-    .panel p { color: var(--muted); margin: 0; }
 
     .tag-list {
       list-style: none;
@@ -426,11 +399,11 @@
     .tag-list li {
       padding: 10px 14px;
       border-radius: 999px;
-      background: rgba(43,127,255,0.08);
-      border: 1px solid rgba(43,127,255,0.12);
-      color: var(--brand-soft);
+      background: var(--red-soft);
+      border: 1px solid rgba(243,23,23,0.12);
+      color: var(--brand);
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .step-list {
@@ -441,25 +414,26 @@
 
     .step {
       display: grid;
-      grid-template-columns: 54px 1fr;
+      grid-template-columns: 56px 1fr;
       gap: 16px;
       padding: 18px;
-      border-radius: 22px;
-      background: linear-gradient(180deg, #ffffff, #f8fbff);
-      border: 1px solid rgba(17,24,39,0.06);
+      border-radius: 24px;
+      background: #ffffff;
+      border: 1px solid rgba(17,17,17,0.06);
+      box-shadow: var(--shadow-soft);
     }
 
     .step-num {
-      width: 54px;
-      height: 54px;
+      width: 56px;
+      height: 56px;
       border-radius: 18px;
-      background: linear-gradient(135deg, var(--brand), var(--accent));
-      color: #fff;
+      background: var(--red);
+      color: #ffffff;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       font-size: 20px;
-      font-weight: 800;
+      font-weight: 900;
     }
 
     .step h4 {
@@ -475,14 +449,14 @@
 
     .value-quote {
       margin: 0;
-      padding: 34px;
-      border-radius: 34px;
-      background: linear-gradient(135deg, rgba(15,23,42,0.96), rgba(31,79,255,0.92));
-      color: rgba(255,255,255,0.96);
-      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.18);
+      padding: 36px;
+      border-radius: 36px;
+      background: var(--brand);
+      color: #ffffff;
+      box-shadow: 0 22px 56px rgba(0,0,0,0.14);
       font-size: clamp(22px, 3vw, 38px);
       line-height: 1.55;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.02em;
     }
 
@@ -497,19 +471,19 @@
     }
 
     .cta-box {
-      padding: 42px;
-      border-radius: 40px;
+      padding: 44px;
+      border-radius: 42px;
       background:
-        radial-gradient(circle at top right, rgba(142,197,255,0.26), transparent 26%),
-        linear-gradient(180deg, rgba(255,255,255,0.88), rgba(245,249,253,0.94));
-      border: 1px solid rgba(17,24,39,0.06);
+        radial-gradient(circle at top right, rgba(243,23,23,0.12), transparent 26%),
+        linear-gradient(180deg, #ffffff, #fbfbfb);
+      border: 1px solid rgba(17,17,17,0.06);
       box-shadow: var(--shadow);
     }
 
     .cta-box h2 {
       margin: 0 0 14px;
-      font-size: clamp(30px, 4vw, 52px);
-      line-height: 1.2;
+      font-size: clamp(32px, 4vw, 54px);
+      line-height: 1.18;
       color: var(--brand);
     }
 
@@ -532,7 +506,7 @@
       gap: 20px;
       flex-wrap: wrap;
       padding-top: 18px;
-      border-top: 1px solid rgba(17,24,39,0.08);
+      border-top: 1px solid rgba(17,17,17,0.08);
     }
 
     @media (max-width: 980px) {
@@ -542,28 +516,36 @@
       .cards-2 {
         grid-template-columns: 1fr;
       }
-
       .hero-metrics { grid-template-columns: 1fr; }
-      .floating-note { position: static; margin-top: 16px; max-width: none; }
+      .floating-note {
+        position: static;
+        margin-top: 16px;
+        max-width: none;
+      }
     }
 
     @media (max-width: 720px) {
-      .section { padding: 74px 0; }
+      .section { padding: 76px 0; }
       .nav {
         min-height: auto;
         padding: 18px 0;
         flex-direction: column;
         align-items: flex-start;
       }
-      .nav-links { flex-wrap: wrap; gap: 14px; }
+      .nav-links {
+        flex-wrap: wrap;
+        gap: 14px;
+      }
       .hero { padding-top: 42px; }
-      .card,
       .panel,
-      .cta-box,
-      .hero-visual { padding: 22px; }
+      .card,
+      .hero-visual,
+      .cta-box { padding: 22px; }
       .step { grid-template-columns: 1fr; }
       .step-num { width: 48px; height: 48px; border-radius: 14px; }
-      .value-quote { padding: 26px; }
+      .value-quote { padding: 28px; }
+      .hero-logo { height: 40px; }
+      .brand-logo { height: 24px; }
     }
   </style>
 </head>
@@ -571,8 +553,7 @@
   <div class="nav-wrap">
     <div class="container nav">
       <a href="#top" class="brand" aria-label="トップへ戻る">
-        <span class="brand-mark"></span>
-        <span>HaxPark Mentor</span>
+        <img class="brand-logo" src="./haxpark-logo.png" alt="HaxPark ロゴ" />
       </a>
       <div class="nav-links">
         <a href="#profile">プロフィール</a>
@@ -589,11 +570,8 @@
       <div class="hero-copy">
         <div class="hero-logo-wrap">
           <div class="hero-logo-box">
-            <!-- HaxParkロゴを入れる場合は、下のsrcを差し替えてください -->
-            <!-- 例: <img class="hero-logo" src="./haxpark-logo.png" alt="HaxPark ロゴ" /> -->
-            <span style="font-weight:800; letter-spacing:0.04em; color:var(--brand);">HaxPark</span>
+            <img class="hero-logo" src="./haxpark-logo.png" alt="HaxPark ロゴ" />
           </div>
-          <div class="hero-logo-note">上のロゴ欄は、HaxPark公式ロゴ画像に差し替えできるように調整済みです。</div>
         </div>
         <div class="eyebrow">HaxPark Main Mentor</div>
         <h1>
@@ -628,11 +606,8 @@
       </div>
 
       <div class="hero-visual">
-        <div class="photo-frame" aria-label="辻さんの写真エリア">
-          <div>
-            <strong>辻さんの写真をここに挿入</strong>
-            <div>あとから画像URLやimgタグに差し替えれば、そのまま反映できます。</div>
-          </div>
+        <div class="photo-frame" aria-label="辻さんの写真">
+          <img src="./tsuji-photo.png" alt="辻 龍一" />
         </div>
         <div class="floating-note">
           未経験からでも、焦らず、でも止まらず進む。辻さんの強みは、受講生ごとのペースに合わせて「続けられる行動」に落とし込めることです。
@@ -791,7 +766,7 @@
           <h2>未経験からの一歩を、<br>安心して踏み出せるように。</h2>
           <p>
             辻さんの紹介サイトとして、そのまま営業導線や面談導線につなげられる構成にしています。
-            写真の差し替えやお問い合わせ先の設定を行えば、そのまま公開運用できます。
+            写真やブランドトーンも含めて、HaxParkらしい信頼感と伴走感が伝わるデザインに整えています。
           </p>
           <div class="hero-actions" style="margin-bottom:0;">
             <a class="btn btn-primary" href="mailto:example@example.com">お問い合わせ先を設定する</a>
@@ -802,23 +777,6 @@
     </section>
   </main>
 
-    <section class="section" style="padding-top:0;">
-      <div class="container">
-        <div class="panel" style="display:flex; align-items:center; justify-content:space-between; gap:22px; flex-wrap:wrap;">
-          <div>
-            <div class="eyebrow">Brand</div>
-            <h3 style="margin-bottom:10px;">HaxParkのブランドトーンにも接続</h3>
-            <p>このエリアにもロゴを差し込めるようにしています。写真やCTAの導線とあわせて、ブランドの一貫性を出しやすい設計です。</p>
-          </div>
-          <div class="hero-logo-box">
-            <!-- ここも同様にロゴ画像へ差し替え可能です -->
-            <!-- 例: <img class="hero-logo" src="./haxpark-logo.png" alt="HaxPark ロゴ" /> -->
-            <span style="font-weight:800; letter-spacing:0.04em; color:var(--brand);">HaxPark Logo</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
   <footer class="footer">
     <div class="container footer-inner">
       <div>© HaxPark Mentor Website</div>
@@ -826,6 +784,4 @@
     </div>
   </footer>
 </body>
-</html>
-
 </html>
